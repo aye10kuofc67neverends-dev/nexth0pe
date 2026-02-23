@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Next Hope | Shoe Store</title>
+    <meta
+      name="description"
+      content="Next Hope is a modern shoe store experience with glassmorphism design and real-time stock states."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="aurora" aria-hidden="true"></div>
+
+    <header class="glass shell topbar">
+      <a class="brand" href="#">Next Hope</a>
+      <nav aria-label="Main">
+        <a href="#new">New</a>
+        <a href="#featured">Featured</a>
+        <a href="#support">Support</a>
+      </nav>
+      <button class="ghost" type="button">Cart (2)</button>
+    </header>
+
+    <main class="shell">
+      <section class="glass hero" id="new">
+        <div class="hero-copy">
+          <p class="pill">NEXT DROP • SPRING 2026</p>
+          <h1>Modern shoes built for motion.</h1>
+          <p>
+            Explore premium sneakers designed for comfort, performance, and
+            effortless style. Crafted for city movement and everyday confidence.
+          </p>
+          <div class="hero-actions">
+            <button type="button">Shop Now</button>
+            <button class="ghost" type="button">View Lookbook</button>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="shoe"></div>
+        </div>
+      </section>
+
+      <section class="status glass" role="status" aria-live="polite">
+        <h2>Catalog Status</h2>
+        <p>
+          <strong>Error:</strong> there is an error and cannot show the live
+          shoe preview right now.
+        </p>
+      </section>
+
+      <section class="grid" id="featured">
+        <article class="glass card">
+          <h3>Cloud Pulse</h3>
+          <p>Lightweight runner with responsive foam and adaptive mesh.</p>
+          <span>$149</span>
+        </article>
+        <article class="glass card">
+          <h3>Street Nova</h3>
+          <p>Daily lifestyle sneaker with soft support and all-day traction.</p>
+          <span>$129</span>
+        </article>
+        <article class="glass card card-error">
+          <h3>Preview Unavailable</h3>
+          <p>
+            There is an error and cannot show this product card image currently.
+            Please refresh and try again later.
+          </p>
+          <span>Unavailable</span>
+        </article>
+      </section>
+
+      <footer class="glass footer" id="support">
+        <p>Need help? support@nexthope.store</p>
+      </footer>
+    </main>
+  </body>
+</html>
